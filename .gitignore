@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+genv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python test and analysis caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local Vector Store
+index.faiss
+metadata.pkl
+
+# Generated ingestion output
+/processed_data/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+enterprise_env
+
+commands.md
+
+.logfire
+
+tenvv
+
+# Claude Code memory & session data
+.claude/
+
+# Logs
+*.log
+
+# refference Docs
+
+graudrails-explain.txt
+report.md
+resuem.txt

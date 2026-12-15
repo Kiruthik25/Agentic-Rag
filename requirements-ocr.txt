@@ -1,0 +1,5 @@
+# Optional PDF OCR; also install the system Tesseract executable/language packs.
+-r requirements-ingestion.txt
+pypdfium2>=4.30
+pytesseract>=0.3.13
+Pillow>=10
